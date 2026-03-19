@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT SIDE */
+.left {
+    width: 30%;
+    background: #111;
+    color: white;
+    padding: 20px;
+    position: relative;
+}
+
+.profile {
+    position: absolute;
+    top: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #0b3c88;
+    object-fit: cover;
+}
+
+.about {
+    margin-top: 230px;
+}
+
+.left h3 {
+    border: 2px solid #00aaff;
+    border-radius: 20px;
+    text-align: center;
+    padding: 5px;
+}
+
+.section ul {
+    padding-left: 20px;
+}
+
+/* RIGHT SIDE */
+.right {
+    width: 70%;
+    background: #eaeaea;
+}
+
+/* HEADER */
+.header {
+    background: #0b3c88;
+    color: white;
+    padding: 40px;
+    padding-left: 180px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 40px;
+    letter-spacing: 2px;
+}
+
+/* CONTENT */
+.content {
+    padding: 20px 40px;
+}
+
+.box {
+    margin-bottom: 25px;
+}
+
+.box h3 {
+    background: #0b3c88;
+    color: white;
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 20px;
+}
+
+/* SKILL BAR */
+.bar {
+    background: #ccc;
+    height: 8px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.bar div {
+    height: 8px;
+    background: #0b3c88;
+    border-radius: 10px;
+}
+
+.box p {
+    display: flex;
+    justify-content: space-between;
+}
